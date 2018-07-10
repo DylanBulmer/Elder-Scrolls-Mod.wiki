@@ -1,0 +1,1 @@
+Download this mod on [Curse Forge](https://minecraft.curseforge.com/projects/elder-scrolls-mod) or in our [releases page](https://github.com/DylanBulmer/Elder-Scrolls-Mod/releases)!
