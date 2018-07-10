@@ -6,5 +6,5 @@
 * Block of Moonstone
 
 **Ores**
-* Malachite Ore
-* Moonstone Ore
+* [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Malachite-Ore)
+* [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Moonstone-Ore)
