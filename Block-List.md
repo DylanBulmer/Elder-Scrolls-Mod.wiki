@@ -6,8 +6,8 @@
 * Block of Moonstone
 
 **Ores**
-* [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Blocks#Malachite-Ore)
-* [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Blocks#Moonstone-Ore)
+* [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#Malachite-Ore)
+* [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#Moonstone-Ore)
 
 ## Ores:
 
