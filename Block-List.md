@@ -1,13 +1,21 @@
 ### Elder Scrolls Mod block list:
 
-**Metals**
-* Block of Steel
-* Block of Malachite
-* Block of Moonstone
+**Blocks**
+* [Block of Malachite](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-malachite)
+* [Block of Moonstone](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-moonstone)
+* [Block of Steel](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-steel)
 
 **Ores**
 * [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#malachite-ore)
 * [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#moonstone-ore)
+
+## Blocks:
+
+### Block of Malachite
+
+### Block of Moonstone
+
+### Block of Steel
 
 ## Ores:
 
