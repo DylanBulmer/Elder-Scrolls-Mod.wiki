@@ -20,12 +20,16 @@
 ## Ores:
 
 ### Malachite Ore:
+&nbsp;&nbsp;&nbsp;&nbsp;**Vein count:** Up to 5 blocks <br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Rarity:** Semi-Common <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;**Location:** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X: Anywhere <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Y: 10 - 64 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Z: Anywhere <br>
 
 ### Moonstone Ore:
+&nbsp;&nbsp;&nbsp;&nbsp;**Vein count:** Up to 10 blocks <br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Rarity:** Common <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;**Location:** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X: Anywhere <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Y: 10 - 64 <br>
