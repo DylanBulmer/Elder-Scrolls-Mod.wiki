@@ -2,7 +2,7 @@
 * [Item List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Items)
 * [Block List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Blocks) <br><br>
 * Blocks/Items
-    *Blocks
+    * Blocks
         * [Block of Malachite](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-malachite)
         * [Block of Moonstone](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-moonstone)
         * [Block of Steel](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-steel)
