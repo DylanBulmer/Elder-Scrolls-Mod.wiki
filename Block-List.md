@@ -1,13 +1,23 @@
 ### Elder Scrolls Mod block list:
 
 **Blocks**
-* [Block of Malachite](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-malachite)
-* [Block of Moonstone](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-moonstone)
-* [Block of Steel](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-steel)
+* [Block of Malachite](#block-of-malachite)
+* [Block of Moonstone](#block-of-moonstone)
+* [Block of Steel](#block-of-steel)
 
 **Ores**
-* [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#malachite-ore)
-* [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#moonstone-ore)
+* [Malachite Ore](#malachite-ore)
+* [Moonstone Ore](#moonstone-ore)
+
+### FAQ on this page
+
+>**How frequent or common is an ore?**<br>
+>In this mod we have set a few standards for how common or rare an ore is, these are as followed:
+>* **Common:** Up to 500 blocks per chunk.
+>* **Semi-Common:** Up to 125 blocks per chunk.
+>* **Rare:** Up to 20 blocks per chunk.
+>
+>Here is some information for people who want greater detail. If you are standing on a chuck of land at sea level *(block layer 62)* and a chunk is 16x16, without any holes or caves, that is 15,872 blocks. Now lets say you are looking for an ore that is common in this chunk, up to 500 blocks out of 15,872 blocks is that ore.
 
 ## Blocks:
 
@@ -21,7 +31,7 @@
 
 ### Malachite Ore:
 &nbsp;&nbsp;&nbsp;&nbsp;**Vein count:** Up to 5 blocks <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**Rarity:** Semi-Common <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Frequency:** Semi-Common <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;**Location:** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X: Anywhere <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Y: 10 - 64 <br>
@@ -29,7 +39,7 @@
 
 ### Moonstone Ore:
 &nbsp;&nbsp;&nbsp;&nbsp;**Vein count:** Up to 10 blocks <br>
-&nbsp;&nbsp;&nbsp;&nbsp;**Rarity:** Common <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;**Frequency:** Common <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;**Location:** <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;X: Anywhere <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Y: 10 - 64 <br>
