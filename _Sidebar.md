@@ -1,5 +1,5 @@
 [Home](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki) <br><br>
-[About the GUIs/HUD](https://github.com/DylanBulmer/Elder-Scrolls-Mod/guis) <br><br>
+[About the GUIs/HUD](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/guis) <br><br>
 [Item List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List) <br>
 [Block List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List) <br><br>
 * Blocks/Items
