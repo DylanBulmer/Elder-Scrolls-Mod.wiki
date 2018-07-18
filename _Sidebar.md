@@ -1,6 +1,6 @@
 * [Home](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki) <br><br>
-* [Item List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Items)
-* [Block List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Blocks) <br><br>
+* [Item List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List)
+* [Block List](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List) <br><br>
 * Blocks/Items
     * Blocks
         * [Block of Malachite](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#block-of-malachite)
