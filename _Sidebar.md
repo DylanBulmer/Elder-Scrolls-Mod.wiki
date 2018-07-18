@@ -9,3 +9,15 @@
     * Ores
         * [Malachite Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#malachite-ore)
         * [Moonstone Ore](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Block-List#moonstone-ore)
+    * Ingots/Nuggets
+        * [Steel Ingot](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#steel-ingot)
+        * [Malachite Ingot](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#malachite-ingot)
+        * [Moonstone Ingot](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#moonstone-ingot)
+        * [Steel Nugget](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#steel-nugget)
+        * [Malachite Nugget](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#malachite-nugget)
+        * [Moonstone Nugget](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#moonstone-nugget)
+    * Weapons
+        * [Elven Dagger](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#elven-dagger)
+        * [Elven Sword](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#elven-sword)
+        * [Glass Dagger](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#glass-dagger)
+        * [Glass Sword](https://github.com/DylanBulmer/Elder-Scrolls-Mod/wiki/Item-List#glass-sword)
