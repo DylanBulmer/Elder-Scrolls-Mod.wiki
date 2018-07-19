@@ -13,9 +13,9 @@
 
 >**How frequent or common is an ore?**<br>
 >In this mod we have set a few standards for how common or rare an ore is, these are as followed:
->* **Common:** Up to 500 blocks per chunk.
->* **Semi-Common:** Up to 125 blocks per chunk.
->* **Rare:** Up to 20 blocks per chunk.
+>* **Common:** Up to 500 blocks per chunk. <br>&nbsp;&nbsp;&nbsp;&nbsp;*(Spawns 50 times with vein count up to 10)*
+>* **Semi-Common:** Up to 125 blocks per chunk. <br>&nbsp;&nbsp;&nbsp;&nbsp;*(Spawns 25 times with vein count up to 5)*
+>* **Rare:** Up to 20 blocks per chunk. <br>&nbsp;&nbsp;&nbsp;&nbsp;*(Spawns 10 times with vein count up to 2)*
 >
 >Here is some information for people who want greater detail. If you are standing on a chuck of land at sea level *(block layer 62)* and a chunk is 16x16, without any holes or caves, that is 15,872 blocks. Now lets say you are looking for an ore that is common in this chunk, up to 500 blocks out of 15,872 blocks is that ore.
 
